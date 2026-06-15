@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harper Nguyen — Software Engineer</title>
+<meta name="description" content="Harper Nguyen — Software Engineer. M.S. in Machine Learning & Statistics. Backend, distributed systems, and ML." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- animated background -->
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-orb orb-1" aria-hidden="true"></div>
+<div class="bg-orb orb-2" aria-hidden="true"></div>
+<div class="bg-orb orb-3" aria-hidden="true"></div>
+
+<!-- scroll progress bar -->
+<div class="progress-bar" id="progress" aria-hidden="true"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#home" class="brand">
+    <span class="brand-mark">HN</span>
+    <span class="brand-name">Harper Nguyen</span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="nav-cta">Let's talk</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-grid">
+    <div class="hero-inner reveal">
+      <p class="hero-kicker">Hi, I'm Harper 👋</p>
+      <h1 class="hero-title">
+        I build <span class="grad-text">reliable backends</span><br />
+        and systems that <span class="grad-text">scale</span>.
+      </h1>
+      <p class="hero-sub">
+        Software Engineer &amp; M.S. candidate in Machine Learning &amp; Statistics.
+        I work across distributed systems, cloud infrastructure, and ML pipelines —
+        from Kubernetes operators at HubSpot to microservices monitoring 10,000+ servers.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View my work</a>
+        <a href="HarperNguyen_Resume.pdf" class="btn btn-ghost" download>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download résumé
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="10000" data-suffix="+">0</span><span class="stat-label">Servers monitored</span></div>
+        <div class="stat"><span class="stat-num" data-target="6000" data-suffix="+">0</span><span class="stat-label">Stocks analyzed</span></div>
+        <div class="stat"><span class="stat-num" data-target="91" data-suffix="%">0</span><span class="stat-label">Test coverage</span></div>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="photo-ring"></div>
+      <img src="harper.jpeg" alt="Harper Nguyen" />
+      <span class="photo-badge"><span class="dot"></span>Open to work</span>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <span class="eyebrow">01 — About</span>
+    <h2>A bit about me</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        I'm a software engineer who likes the hard, invisible parts of systems —
+        the orchestration layers, the replication pipelines, the things that have to
+        <em>not break</em> while thousands of requests fly through them.
+      </p>
+      <p>
+        Most recently I interned at <strong>HubSpot</strong>, where I built their first
+        Java-based Kubernetes operator for the SQL Control Plane. Before that I worked on
+        backend infrastructure at <strong>Viettel Cyber Security</strong> and full-stack
+        real-estate apps through the <strong>Open Avenues Build Fellowship</strong>.
+      </p>
+      <p>
+        I'm currently pursuing my <strong>M.S. in Machine Learning &amp; Statistics</strong>
+        at Claremont Graduate University, blending solid engineering with data-driven thinking.
+      </p>
+    </div>
+    <aside class="about-card reveal">
+      <div class="about-card-row">
+        <span class="ac-label">Education</span>
+        <span class="ac-value">M.S. Machine Learning &amp; Statistics<br /><small>Claremont Graduate University · 2027</small></span>
+      </div>
+      <div class="about-card-row">
+        <span class="ac-label">Focus</span>
+        <span class="ac-value">Backend · Distributed Systems · ML Pipelines</span>
+      </div>
+      <div class="about-card-row">
+        <span class="ac-label">Based in</span>
+        <span class="ac-value">United States</span>
+      </div>
+      <div class="about-card-row">
+        <span class="ac-label">Status</span>
+        <span class="ac-value"><span class="dot"></span>Open to opportunities</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <div class="section-head reveal">
+    <span class="eyebrow">02 — Experience</span>
+    <h2>Where I've worked</h2>
+  </div>
+  <div class="timeline">
+
+    <article class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-top">
+          <h3>Software Engineer Intern</h3>
+          <span class="tl-date">Jun 2025 – Sep 2025</span>
+        </div>
+        <p class="tl-org">HubSpot, Inc · SQL Orchestration Team · Cambridge, MA</p>
+        <ul class="tl-points">
+          <li>Built HubSpot's first <strong>Java-based Kubernetes operator</strong> for the SQL Control Plane, automating resource generation and cutting infrastructure toil by <strong>30%</strong>.</li>
+          <li>Developed <strong>10+ automated alert handlers</strong> for the data replication system, reducing SQL team toil by <strong>40%</strong> in cross-hublet replication.</li>
+          <li>Designed acceptance tests &amp; observability with <strong>Prometheus and Grafana</strong>, reducing migration risk by <strong>90%</strong>.</li>
+        </ul>
+        <div class="tags">
+          <span>Java</span><span>Kubernetes</span><span>MySQL</span><span>Prometheus</span><span>Grafana</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-top">
+          <h3>Backend Engineer Intern</h3>
+          <span class="tl-date">May 2024 – Aug 2024</span>
+        </div>
+        <p class="tl-org">Viettel Cyber Security · Ha Noi, Vietnam</p>
+        <ul class="tl-points">
+          <li>Built a system to monitor uptime of <strong>10,000+ servers</strong> using Golang, Gin, and OpenAPI with JWT auth; launched <strong>10+ microservices</strong> with gRPC, protobuf, and Jenkins.</li>
+          <li>Raised backend unit-test coverage from <strong>63% to 91%</strong> using Docker-based integration testing.</li>
+          <li>Used <strong>Redis, Kafka, Elasticsearch, and PostgreSQL</strong> to process thousands of health-check events per day with robust error handling.</li>
+        </ul>
+        <div class="tags">
+          <span>Golang</span><span>gRPC</span><span>Kafka</span><span>Elasticsearch</span><span>Redis</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-content">
+        <div class="tl-top">
+          <h3>Software Engineer Intern</h3>
+          <span class="tl-date">Feb 2024 – May 2024</span>
+        </div>
+        <p class="tl-org">The Build Fellowship by Open Avenues · New York, NY</p>
+        <ul class="tl-points">
+          <li>Created a full-stack web app with <strong>React, GraphQL &amp; Apollo Client</strong> to display <strong>1M+ real estate listings</strong> with advanced filters and interactive maps.</li>
+          <li>Optimized backend processes by <strong>50%</strong> and improved UX with <strong>Azure Data API</strong> and Google APIs for dynamic geocoding and street views.</li>
+        </ul>
+        <div class="tags">
+          <span>TypeScript</span><span>GraphQL</span><span>React</span><span>Azure</span>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <span class="eyebrow">03 — Projects</span>
+    <h2>Things I've built</h2>
+  </div>
+  <div class="projects">
+
+    <article class="project-card reveal">
+      <div class="pc-glow"></div>
+      <div class="pc-head">
+        <div class="pc-icon">💸</div>
+        <a class="pc-link" href="https://github.com/ngnguyen512/money-mate" target="_blank" rel="noopener" aria-label="MoneyMate on GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+      </div>
+      <h3>MoneyMate</h3>
+      <p class="pc-desc">
+        A microservices-based financial management platform with automated receipt scanning
+        and investment functions. Led a team of 4; reduced manual input by <strong>85%</strong>
+        through end-to-end ML integration.
+      </p>
+      <ul class="pc-bullets">
+        <li>Distributed <strong>OCR pipeline</strong> with Tesseract + OpenCV, scaling across 100+ receipts/day.</li>
+        <li>Cloud infra on AWS (RDS, S3, Kafka) for streaming financial data and high availability.</li>
+      </ul>
+      <div class="tags">
+        <span>Java</span><span>Spring Boot</span><span>AWS</span><span>OCR</span><span>Kafka</span>
+      </div>
+      <a class="pc-cta" href="https://github.com/ngnguyen512/money-mate" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="pc-glow"></div>
+      <div class="pc-head">
+        <div class="pc-icon">📈</div>
+        <a class="pc-link" href="https://github.com/ngnguyen512/Stock_Trader" target="_blank" rel="noopener" aria-label="Stock Trader on GitHub">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+      </div>
+      <h3>Automated Stock Trading &amp; Analysis</h3>
+      <p class="pc-desc">
+        A Python system that analyzes earnings data for <strong>6,000+ stocks</strong> on NASDAQ
+        and makes investment decisions within a set budget — fully automated end to end.
+      </p>
+      <ul class="pc-bullets">
+        <li>PostgreSQL database managing <strong>20,000+ transactional records</strong> with earnings dates.</li>
+        <li>Leveraged the E-Trade API to execute <strong>1,000+ real-time trades</strong> — previews, buys, sells.</li>
+      </ul>
+      <div class="tags">
+        <span>Python</span><span>AWS</span><span>PostgreSQL</span><span>E-Trade API</span>
+      </div>
+      <a class="pc-cta" href="https://github.com/ngnguyen512/Stock_Trader" target="_blank" rel="noopener">View on GitHub →</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <span class="eyebrow">04 — Skills</span>
+    <h2>My toolkit</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-group reveal">
+      <h4>Languages</h4>
+      <div class="chips">
+        <span>Java</span><span>Golang</span><span>Python</span><span>C++</span><span>C#</span>
+        <span>JavaScript</span><span>TypeScript</span><span>SQL</span><span>Bash</span><span>HTML/CSS</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h4>Frameworks &amp; Architecture</h4>
+      <div class="chips">
+        <span>Spring Boot</span><span>Microservices</span><span>gRPC</span><span>.NET</span>
+        <span>Django</span><span>Next.js</span><span>Node.js</span><span>Express</span><span>React</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h4>Databases &amp; Messaging</h4>
+      <div class="chips">
+        <span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Vitess</span>
+        <span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>GraphQL</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h4>DevOps &amp; Cloud</h4>
+      <div class="chips">
+        <span>Kubernetes</span><span>Docker</span><span>AWS</span><span>CI/CD</span>
+        <span>Maven</span><span>Linux</span><span>Git</span><span>Postman</span>
+      </div>
+    </div>
+    <div class="skill-group reveal">
+      <h4>AI / Machine Learning</h4>
+      <div class="chips">
+        <span>OCR</span><span>Computer Vision</span><span>OpenCV</span><span>Tesseract</span>
+        <span>ML Pipelines</span><span>Data Preprocessing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="contact-inner reveal">
+    <span class="eyebrow">05 — Contact</span>
+    <h2>Let's build something together</h2>
+    <p class="contact-sub">
+      I'm open to software engineering roles and interesting collaborations.
+      The fastest way to reach me is email.
+    </p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:hanguyen246200@gmail.com">hanguyen246200@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+17745785129">+1 (774) 578-5129</a>
+    </div>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/hnguyen246/" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      </a>
+      <a href="https://github.com/ngnguyen512" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2 0 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+      </a>
+      <a href="mailto:hanguyen246200@gmail.com" aria-label="Email">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M2 4h20c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H2c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm10 7L2.5 5.7v.3L12 12l9.5-6v-.3L12 11z"/><path d="M2 8.2V18h20V8.2l-10 6-10-6z"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Harper Nguyen · Built with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
